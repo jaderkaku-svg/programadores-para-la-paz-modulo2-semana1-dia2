@@ -8,15 +8,15 @@ Responde con tus propias palabras.
 
 1. ¿Qué es fetch?
 
-Respuesta:
+Respuesta: un mensajero que lleva la orden al servidor 
 
 2. ¿Para qué sirve fetch en una página web?
-
-Respuesta:
+ 
+Respuesta: para hacer peticiones a un servidor atraves de la red
 
 3. ¿Qué significa que el cliente consulte información al servidor?
 
-Respuesta:
+Respuesta: 
 
 4. ¿Qué ruta se usa para consultar la campaña?
 
@@ -32,16 +32,16 @@ Respuesta:
 
 7. ¿Qué método se usa para consultar información?
 
-Respuesta:
+Respuesta: get
 
 8. ¿Qué método se usa para enviar información?
 
-Respuesta:
+Respuesta: post
 
 9. ¿Qué hace await en esta práctica?
 
-Respuesta:
+Respuesta: hace que el servidor espere para darnos una respuesta
 
 10. ¿Cómo ayuda fetch a construir una plataforma comunitaria?
 
-Respuesta:
+Respuesta: 

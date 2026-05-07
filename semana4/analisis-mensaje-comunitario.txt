@@ -1,8 +1,8 @@
 Análisis de mensaje comunitario – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Jader Caicedo Cuesta
+Fecha: 7/05/2026
+Nombre de la rama:Jader_Caicedo
 
 Lee el aviso mostrado por el servidor y responde.
 
@@ -11,11 +11,11 @@ Aviso base:
 
 1. ¿El mensaje es claro?
 
-Respuesta:
+Respuesta: si esclaro porque nos indica que informacion vamos 
 
 2. ¿El mensaje ayuda a prevenir desinformación?
 
-Respuesta:
+Respuesta: 
 
 3. ¿Qué le agregarías para hacerlo más útil para una comunidad?
 
